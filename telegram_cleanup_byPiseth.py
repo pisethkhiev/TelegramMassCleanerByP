@@ -11,6 +11,8 @@ async def main():
     api_hash = input("Enter API Hash: ").strip()
     hours_back = int(input("Scan how many hours back? (e.g., 48): ").strip() or "48")
     keyword = input("Filter filename keyword (press Enter for ALL .rar files): ").strip().lower()
+
+    #Dry scan for scan only deactivate dry scan do mass deleted of any unwanted file. 
     
     dry_run_input = input("Run in DRY RUN mode first? (Y/n): ").strip().lower()
     dry_run = dry_run_input != "n"
